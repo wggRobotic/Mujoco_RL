@@ -1,0 +1,11 @@
+{
+    //"python.analysis.extraPaths": [
+    //    "${workspaceFolder}/build/release/python"
+    //],
+    "python.analysis.typeCheckingMode": "standard",
+    "python.languageServer": "Pylance",
+
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}/build/release"
+    ]
+}
